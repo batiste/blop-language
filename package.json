@@ -53,7 +53,7 @@
     "eslint-plugin-ie11": "^1.0.0",
     "eslint-plugin-import": "^2.32.0",
     "express": "^5.2.1",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "happy-dom": "^20.6.1",
     "jsdom": "^27.0.1",
     "meta-parser-generator": "==1.2.0",
